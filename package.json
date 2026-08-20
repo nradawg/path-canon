@@ -1,0 +1,17 @@
+{
+  "name": "path-canon",
+  "version": "0.1.0",
+  "description": "Normalize, split, and compare Windows and POSIX file paths lexically, with zero filesystem access. Refuses ambiguity: UNC roots clamp dot-dot, drive-relative paths stay drive-relative, verbatim paths stay untouched.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["path", "windows", "posix", "unc", "normalize", "canonicalize", "lexical", "zero-dependencies"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/path-canon.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
